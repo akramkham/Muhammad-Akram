@@ -1,0 +1,8 @@
+{
+  "name": "Muhammad Akram — 3D Academic Portfolio",
+  "description": "Premium 3D academic portfolio of Muhammad Akram, BS Mathematics student at Bahauddin Zakariya University (BZU), Multan. Showcasing mathematical modeling, AI, database systems, and an interactive 3D Mathematics Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
